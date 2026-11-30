@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:24:37+0000",
+ "updated": "2026-11-30T06:24:49+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,9 +320,48 @@
   }
  ],
  "events": {
-  "aggiornato": "2026-11-29T07:23:43+0100",
-  "data": "2026-11-29",
+  "aggiornato": "2026-11-30T07:23:51+0100",
+  "data": "2026-11-30",
   "eventi": [
+   {
+    "altri_premi": {
+     "Mini-Raid Medal": 21,
+     "Rare Medal": 100
+    },
+    "cc_diretti": 10,
+    "cc_negozio": 0,
+    "drop": [
+     "Mini-Raid Medal",
+     "Multi-Z Power 10",
+     "Equipment Medal"
+    ],
+    "fine": "mar 1/12 07:00",
+    "id": 801302,
+    "inizio": "dom 29/11 15:45",
+    "link": "https://dblegends.net/event/801302",
+    "lungo": false,
+    "motivo": "scade tra 23 ore",
+    "negozi": [
+     {
+      "cc": 200,
+      "cc_costo": {
+       "Mini-Raid Medal": 400
+      },
+      "consigliati": [
+       "Dragon Ball Super: Beerus Coin ×1 (100 Mini-Raid Medal, max 1)"
+      ],
+      "id": "80130",
+      "nome": "Mini-Raid Medal Exchange",
+      "proprio": false
+     }
+    ],
+    "nome": "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
+    "ore_rimaste": 24,
+    "priorita": 1,
+    "stage": 1,
+    "stamina": 0,
+    "tipo": "Raid"
+   },
    {
     "altri_premi": {
      "Black Friday Raid Medal": 125,
@@ -378,7 +417,7 @@
      }
     ],
     "nome": "Black Friday Raid 2026",
-    "ore_rimaste": 72,
+    "ore_rimaste": 48,
     "priorita": 1,
     "stage": 2,
     "stamina": 0,
@@ -401,7 +440,7 @@
     "motivo": "567 Chrono Crystal in palio",
     "negozi": [],
     "nome": "Another Future! The Android Menace",
-    "ore_rimaste": 72,
+    "ore_rimaste": 48,
     "priorita": 1,
     "stage": 17,
     "stamina": 17,
@@ -441,7 +480,7 @@
      }
     ],
     "nome": "ZENKAI Ultra Space-Time Rush",
-    "ore_rimaste": 72,
+    "ore_rimaste": 48,
     "priorita": 1,
     "stage": 13,
     "stamina": 0,
@@ -474,7 +513,7 @@
      }
     ],
     "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #2",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 2,
     "stage": 4,
     "stamina": 1,
@@ -515,7 +554,7 @@
      }
     ],
     "nome": "ZENKAI Rush Battle - Magenta -",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 2,
     "stage": 1,
     "stamina": 0,
@@ -574,7 +613,7 @@
      }
     ],
     "nome": "Festival Hyperdimensional Co-Op VS Gamma 2",
-    "ore_rimaste": 240,
+    "ore_rimaste": 216,
     "priorita": 2,
     "stage": 3,
     "stamina": 0,
@@ -626,7 +665,7 @@
      }
     ],
     "nome": "Legendary Raging Battle -GT- Gogeta VS Omega Shenron",
-    "ore_rimaste": 240,
+    "ore_rimaste": 216,
     "priorita": 2,
     "stage": 6,
     "stamina": 6,
@@ -662,11 +701,32 @@
      }
     ],
     "nome": "Superheroes of Justice: Gamma 1",
-    "ore_rimaste": 1080,
+    "ore_rimaste": 1056,
     "priorita": 2,
     "stage": 9,
     "stamina": 9,
     "tipo": "Storia/evento"
+   },
+   {
+    "altri_premi": {},
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "drop": [
+     "Summon Ticket"
+    ],
+    "fine": "mar 1/12 07:00",
+    "id": 19072,
+    "inizio": "lun 30/11 07:00",
+    "link": "https://dblegends.net/event/19072",
+    "lungo": false,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "negozi": [],
+    "nome": "Fortune! Festival Summon Ticket Acquisition Battle",
+    "ore_rimaste": 24,
+    "priorita": 3,
+    "stage": 1,
+    "stamina": 1,
+    "tipo": "Biglietti evocazione"
    },
    {
     "altri_premi": {
@@ -686,7 +746,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "WEEKEND SPECIAL CHOICE!",
-    "ore_rimaste": 48,
+    "ore_rimaste": 24,
     "priorita": 3,
     "stage": 3,
     "stamina": 3,
@@ -711,7 +771,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "WEEKEND Arts Boost Battle!",
-    "ore_rimaste": 48,
+    "ore_rimaste": 24,
     "priorita": 3,
     "stage": 6,
     "stamina": 60,
@@ -735,7 +795,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Leave It to Pan! Operation: Energize!!",
-    "ore_rimaste": 48,
+    "ore_rimaste": 24,
     "priorita": 3,
     "stage": 2,
     "stamina": 2,
@@ -768,7 +828,7 @@
      }
     ],
     "nome": "Huzzah! Operation Get Characters!",
-    "ore_rimaste": 72,
+    "ore_rimaste": 48,
     "priorita": 3,
     "stage": 2,
     "stamina": 3,
@@ -789,7 +849,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Path to Friendship - Play Every Day and Raise Friendship Ranks! -",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 3,
     "stage": 1,
     "stamina": 1,
@@ -813,7 +873,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Boost Up Battle! Arts Cores",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 3,
     "stage": 4,
     "stamina": 31,
@@ -837,7 +897,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Amazing Arts Seed Harvest Fest",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 3,
     "stage": 15,
     "stamina": 150,
@@ -867,7 +927,7 @@
      }
     ],
     "nome": "Equipment Selection Battle",
-    "ore_rimaste": 192,
+    "ore_rimaste": 168,
     "priorita": 3,
     "stage": 1,
     "stamina": 2,
@@ -888,7 +948,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Ultimate Equipment Collection",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 103,
     "stamina": 103,
@@ -909,7 +969,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Goku the Saiyan's Battle Chronicles",
-    "ore_rimaste": 2928,
+    "ore_rimaste": 2904,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -932,7 +992,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "The Dreaded Ginyu Force",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 27,
     "stamina": 27,
@@ -954,7 +1014,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Majin Buu's Revival",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 15,
     "stamina": 45,
@@ -976,7 +1036,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Project Zero Mortals",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 12,
     "stamina": 36,
@@ -999,7 +1059,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Raditz Attacks!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 19,
     "stamina": 19,
@@ -1022,7 +1082,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Nappa the Cruel!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 19,
     "stamina": 19,
@@ -1045,7 +1105,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "The Advent of Frieza, the Universal Emperor!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 18,
     "stamina": 18,
@@ -1068,7 +1128,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Fierce Battle! Vegeta the Prince of Fate",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 18,
     "stamina": 18,
@@ -1096,7 +1156,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Long Ago...There Was a Small Encounter",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1115,7 +1175,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "LEGEND Test Battle",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 1,
     "stamina": 1,
@@ -1142,7 +1202,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Start Dash Bonus",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1194,7 +1254,7 @@
      }
     ],
     "nome": "Hands-On Training! Legends Power-Up School",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1216,7 +1276,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Joined Forces! A Life-or-Death Struggle!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 4,
     "stamina": 8,
@@ -1253,7 +1313,7 @@
      }
     ],
     "nome": "Comeback Choice Battle!!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 5,
     "stamina": 5,
@@ -1272,7 +1332,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Dynamic Area Battle",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 1,
     "stamina": 0,
@@ -1295,7 +1355,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "A Father-Son Bond A Fierce Fight to the Death!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 5,
     "stamina": 10,
@@ -1314,7 +1374,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Learn With Trunks! Path to Victory Battle Lecture!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 28,
     "stamina": 0,
@@ -1333,7 +1393,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Get the LEGENDS LIMITED Experience!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 1,
     "stamina": 0,
@@ -1359,7 +1419,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Let's Fight!",
-    "ore_rimaste": 27081,
+    "ore_rimaste": 27057,
     "priorita": 3,
     "stage": 3,
     "stamina": 3,
@@ -1368,28 +1428,18 @@
   ],
   "fonte": "https://dblegends.net/events",
   "in_scadenza": [
+   "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
+   "Black Friday Raid 2026",
+   "Another Future! The Android Menace",
+   "ZENKAI Ultra Space-Time Rush",
+   "Fortune! Festival Summon Ticket Acquisition Battle",
    "WEEKEND SPECIAL CHOICE!",
    "WEEKEND Arts Boost Battle!",
-   "Leave It to Pan! Operation: Energize!!"
+   "Leave It to Pan! Operation: Energize!!",
+   "Huzzah! Operation Get Characters!"
   ],
-  "nota_coach": "1) Scadono mer 2/12 alle 7:00 (72 ore): Black Friday Raid (1.420 CC, 0 stamina) e Another Future! The Android Menace (567 CC, 17 stamina). Inizia oggi.\n2) La ZENKAI Ultra Space-Time Rush scade mer 2/12 alle 7:00 (13 stage, 35 ZENKAI Rush Medal) per l'Awakening Z Power del negozio Rush (max 70); la ZENKAI Rush Battle resta fino al 5/12.\n3) Festival Double-Up #2 (1 stamina, fino al 5/12): medaglie per il negozio Double-Up Ticket #1 Exchange (fino a 1.600 CC in tutto).\n4) Medaglie per il negozio Festival Gold (fino a 8.000 CC in tutto): Legendary Raging Battle (6 stamina, fino al 9/12) e Superheroes of Justice: Gamma 1 (9 stamina, fino al 13/1).\nIn arrivo, un giorno solo: oggi alle 15:45 il Mini Raid bonus (fino al 1/12), lun 30/11 Fortune! Festival Summon Ticket Battle, mar 1/12 Multi-Z Power Battle.",
+  "nota_coach": "1) Scade domani mar 1/12 alle 7:00: il Mini Raid bonus (10 CC + medaglie per il negozio Mini-Raid, fino a 200 CC), 0 stamina. Scadono anche Fortune! Festival Summon Ticket Battle e le battaglie WEEKEND (premi minori).\n2) Scadono mer 2/12 alle 7:00 (48 ore): Black Friday Raid (1.420 CC, 0 stamina) e Another Future! The Android Menace (567 CC, 17 stamina). Chiudili entro domani.\n3) Anche la ZENKAI Ultra Space-Time Rush scade mer 2/12 alle 7:00 (13 stage, 35 ZENKAI Rush Medal) per l'Awakening Z Power del negozio Rush (max 70); la ZENKAI Rush Battle resta fino al 5/12.\n4) Festival Double-Up #2 (1 stamina, fino al 5/12): medaglie per il negozio Double-Up Ticket #1 Exchange (fino a 1.600 CC in tutto). Medaglie Festival Gold (fino a 8.000 CC) da Legendary Raging Battle e Gamma 1.\nIn arrivo, un giorno solo: mar 1/12 Multi-Z Power Battle.",
   "prossimi": [
-   {
-    "fine": "mar 1/12 07:00",
-    "id": 801302,
-    "inizio": "dom 29/11 15:45",
-    "link": "https://dblegends.net/event/801302",
-    "nome": "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
-    "tipo": "Raid"
-   },
-   {
-    "fine": "mar 1/12 07:00",
-    "id": 19072,
-    "inizio": "lun 30/11 07:00",
-    "link": "https://dblegends.net/event/19072",
-    "nome": "Fortune! Festival Summon Ticket Acquisition Battle",
-    "tipo": "Biglietti evocazione"
-   },
    {
     "fine": "mer 2/12 07:00",
     "id": 19111,
@@ -1399,6 +1449,6 @@
     "tipo": "Z Power"
    }
   ],
-  "totale_cc": 11917
+  "totale_cc": 12127
  }
 }
