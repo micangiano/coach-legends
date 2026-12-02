@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:25:36+0000",
+ "updated": "2026-12-02T06:26:15+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,133 +320,9 @@
   }
  ],
  "events": {
-  "aggiornato": "2026-12-01T07:24:04+0100",
-  "data": "2026-12-01",
+  "aggiornato": "2026-12-02T07:24:40+0100",
+  "data": "2026-12-02",
   "eventi": [
-   {
-    "altri_premi": {
-     "Black Friday Raid Medal": 125,
-     "Black Friday Raid Medal II": 125
-    },
-    "cc_diretti": 20,
-    "cc_negozio": 1400,
-    "drop": [
-     "Black Friday Raid Medal",
-     "Festival Medal 2026 (Silver)",
-     "Multi-Z Power 10",
-     "Equipment Medal",
-     "Black Friday Raid Medal II"
-    ],
-    "fine": "mer 2/12 07:00",
-    "id": 80136,
-    "inizio": "sab 21/11 07:00",
-    "link": "https://dblegends.net/event/80136",
-    "lungo": false,
-    "motivo": "scade tra 23 ore",
-    "negozi": [
-     {
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [
-       "Sleeves [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "Background [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "Background [Legends Festival 2026] [Black] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "LEGENDS FESTIVAL 2026 LEGENDS LIMITED Guaranteed Summon Ticket ×1 (100 Festival Medal 2026 (Silver), max 5)",
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (10 Festival Medal 2026 (Silver), max 50)",
-       "Festival Plate 2026 ×1 (3 Festival Medal 2026 (Silver), max 100)"
-      ],
-      "id": "50126",
-      "nome": "Festival Medal 2026 (Silver) Exchange Shop",
-      "proprio": false
-     },
-     {
-      "cc": 1400,
-      "cc_costo": {
-       "Black Friday Raid Medal": 2400,
-       "Black Friday Raid Medal II": 2400
-      },
-      "consigliati": [
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Black Friday Raid Medal, max 20)",
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Black Friday Raid Medal II, max 20)",
-       "Sleeves [Fusion Pose Goku and Vegeta] ×1 (100 Black Friday Raid Medal II, max 1)",
-       "BLACK FRIDAY Feature Summon Consecutive Summon Ticket ×1 (7 Black Friday Premium Medal, max 2)",
-       "Festival Medal 2026 (Gold) ×1 (2 Black Friday Premium Medal, max 6)"
-      ],
-      "id": "80136",
-      "nome": "Black Friday Raid Medal Exchange Shop",
-      "proprio": true
-     }
-    ],
-    "nome": "Black Friday Raid 2026",
-    "ore_rimaste": 24,
-    "priorita": 1,
-    "stage": 2,
-    "stamina": 0,
-    "tipo": "Raid"
-   },
-   {
-    "altri_premi": {
-     "Rare Medal": 170,
-     "Title": 1,
-     "Training Item": 91
-    },
-    "cc_diretti": 567,
-    "cc_negozio": 0,
-    "drop": [],
-    "fine": "mer 2/12 07:00",
-    "id": 24700,
-    "inizio": "sab 21/11 07:00",
-    "link": "https://dblegends.net/event/24700",
-    "lungo": false,
-    "motivo": "scade tra 23 ore",
-    "negozi": [],
-    "nome": "Another Future! The Android Menace",
-    "ore_rimaste": 24,
-    "priorita": 1,
-    "stage": 17,
-    "stamina": 17,
-    "tipo": "Storia/evento"
-   },
-   {
-    "altri_premi": {
-     "Rush Medal": 65500,
-     "ZENKAI Rush Medal": 35
-    },
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "drop": [],
-    "fine": "mer 2/12 07:00",
-    "id": 40236,
-    "inizio": "mer 18/11 07:00",
-    "link": "https://dblegends.net/event/40236",
-    "lungo": false,
-    "motivo": "scade tra 23 ore",
-    "negozi": [
-     {
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [
-       "You're stronger than I thought. I'm surprised. ×1 (150 Rush Medal, max 1)",
-       "Expand Equipment Limit ×1 (15.000 Rush Medal, max 20)",
-       "RUSH LIMITED! #2 Summon Ticket ×1 (4.000 Rush Medal, max 15)",
-       "Expand Equipment Limit ×1 (1 ZENKAI Rush Medal, max 20)",
-       "I wanna see teamwork! ×1 (5.000 Rush Medal, max 48)",
-       "Blueprint ×1 (3.500 Rush Medal, max 6)",
-       "A God Facing a God ×1 (3.500 Rush Medal)",
-       "A Nostalgic Weapon ×1 (1.000 Rush Medal)"
-      ],
-      "id": "40001",
-      "nome": "Ultra Space-Time Rush",
-      "proprio": false
-     }
-    ],
-    "nome": "ZENKAI Ultra Space-Time Rush",
-    "ore_rimaste": 24,
-    "priorita": 1,
-    "stage": 13,
-    "stamina": 0,
-    "tipo": "Rush"
-   },
    {
     "altri_premi": {},
     "cc_diretti": 0,
@@ -459,13 +335,14 @@
     "inizio": "sab 28/11 07:00",
     "link": "https://dblegends.net/event/105602",
     "lungo": false,
-    "motivo": "medaglie per il negozio Double-Up Ticket #1 Exchange (fino a 1.600 CC in tutto)",
+    "motivo": "medaglie per il negozio Double-Up Ticket #1 Exchange (fino a 2.400 CC in tutto)",
     "negozi": [
      {
-      "cc": 1600,
+      "cc": 2400,
       "cc_costo": {
        "Double-Up Ticket #1": 8,
-       "Double-Up Ticket #2": 8
+       "Double-Up Ticket #2": 8,
+       "Double-Up Ticket #3": 8
       },
       "consigliati": [],
       "id": "105601",
@@ -474,8 +351,8 @@
      }
     ],
     "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #2",
-    "ore_rimaste": 96,
-    "priorita": 2,
+    "ore_rimaste": 72,
+    "priorita": 1,
     "stage": 4,
     "stamina": 1,
     "tipo": "Doppio premio"
@@ -515,11 +392,153 @@
      }
     ],
     "nome": "ZENKAI Rush Battle - Magenta -",
-    "ore_rimaste": 96,
-    "priorita": 2,
+    "ore_rimaste": 72,
+    "priorita": 1,
     "stage": 1,
     "stamina": 0,
     "tipo": "Rush"
+   },
+   {
+    "altri_premi": {
+     "Dual Raid Medal": 125,
+     "Dual Raid Medal II": 125
+    },
+    "cc_diretti": 20,
+    "cc_negozio": 700,
+    "drop": [
+     "Dual Raid Medal",
+     "Festival Medal 2026 (Silver)",
+     "Multi-Z Power 10",
+     "Equipment Medal",
+     "Dual Raid Medal II"
+    ],
+    "fine": "mer 9/12 07:00",
+    "id": 80137,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/80137",
+    "lungo": false,
+    "motivo": "720 Chrono Crystal in palio",
+    "negozi": [
+     {
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": [
+       "Sleeves [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "Background [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "Background [Legends Festival 2026] [Black] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "LEGENDS FESTIVAL 2026 LEGENDS LIMITED Guaranteed Summon Ticket ×1 (100 Festival Medal 2026 (Silver), max 5)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (10 Festival Medal 2026 (Silver), max 50)",
+       "Festival Plate 2026 ×1 (3 Festival Medal 2026 (Silver), max 100)"
+      ],
+      "id": "50126",
+      "nome": "Festival Medal 2026 (Silver) Exchange Shop",
+      "proprio": false
+     },
+     {
+      "cc": 700,
+      "cc_costo": {
+       "Dual Raid Medal": 1200,
+       "Dual Raid Medal II": 1700
+      },
+      "consigliati": [
+       "Festival Medal 2026 (Gold) ×1 (1.000 Dual Raid Medal, max 1)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Dual Raid Medal, max 15)",
+       "Festival Medal 2026 (Gold) ×1 (1.000 Dual Raid Medal II, max 2)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Dual Raid Medal II, max 15)"
+      ],
+      "id": "80137",
+      "nome": "Dual Raid Medal Exchange Shop",
+      "proprio": true
+     }
+    ],
+    "nome": "Dual Raid VS Cell",
+    "ore_rimaste": 168,
+    "priorita": 2,
+    "stage": 2,
+    "stamina": 0,
+    "tipo": "Raid"
+   },
+   {
+    "altri_premi": {
+     "Rare Medal": 170,
+     "Title": 1,
+     "Training Item": 91
+    },
+    "cc_diretti": 567,
+    "cc_negozio": 0,
+    "drop": [],
+    "fine": "mer 9/12 07:00",
+    "id": 23600,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/23600",
+    "lungo": false,
+    "motivo": "567 Chrono Crystal in palio",
+    "negozi": [],
+    "nome": "Cell: The Evolving Life Form Part II",
+    "ore_rimaste": 168,
+    "priorita": 2,
+    "stage": 17,
+    "stamina": 17,
+    "tipo": "Storia/evento"
+   },
+   {
+    "altri_premi": {
+     "Rare Medal": 120
+    },
+    "cc_diretti": 412,
+    "cc_negozio": 0,
+    "drop": [],
+    "fine": "mer 9/12 07:00",
+    "id": 25,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/25",
+    "lungo": false,
+    "motivo": "412 Chrono Crystal in palio",
+    "negozi": [],
+    "nome": "Cabba, the Saiyan from Universe 6",
+    "ore_rimaste": 168,
+    "priorita": 2,
+    "stage": 12,
+    "stamina": 12,
+    "tipo": "Storia/evento"
+   },
+   {
+    "altri_premi": {
+     "Rare Medal": 20
+    },
+    "cc_diretti": 0,
+    "cc_negozio": 150,
+    "drop": [
+     "Gem Fragment",
+     "Gasha Item"
+    ],
+    "fine": "mer 9/12 07:00",
+    "id": 105301,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/105301",
+    "lungo": false,
+    "motivo": "150 Chrono Crystal in palio",
+    "negozi": [
+     {
+      "cc": 150,
+      "cc_costo": {
+       "Gem Fragment": 1500
+      },
+      "consigliati": [
+       "Very Bountiful Treasure Box ×1 (1.000 Gem Fragment, max 1)",
+       "Bountiful Treasure Box ×1 (500 Gem Fragment, max 1)"
+      ],
+      "id": "105301",
+      "nome": "Gem Fragment Exchange",
+      "proprio": true
+     }
+    ],
+    "nome": "Treasure Dive! LEGENDS Search Squad! ~ Consume Energy and Get Chrono Crystals ~",
+    "ore_rimaste": 168,
+    "priorita": 2,
+    "stage": 1,
+    "stamina": 10,
+    "tipo": "Storia/evento"
    },
    {
     "altri_premi": {
@@ -574,7 +593,7 @@
      }
     ],
     "nome": "Festival Hyperdimensional Co-Op VS Gamma 2",
-    "ore_rimaste": 192,
+    "ore_rimaste": 168,
     "priorita": 2,
     "stage": 3,
     "stamina": 0,
@@ -582,12 +601,12 @@
    },
    {
     "altri_premi": {
-     "Festival Medal 2026 (Gold)": 1,
-     "Festival Medal 2026 (Silver)": 5,
-     "Rare Medal": 168,
-     "Seed Exchange Medal": 5,
-     "Slot Remover": 80,
-     "Title": 1
+     "Festival Medal 2026 (Gold)": 2,
+     "Festival Medal 2026 (Silver)": 10,
+     "Rare Medal": 280,
+     "Seed Exchange Medal": 25,
+     "Slot Remover": 150,
+     "Title": 2
     },
     "cc_diretti": 0,
     "cc_negozio": 0,
@@ -626,11 +645,51 @@
      }
     ],
     "nome": "Legendary Raging Battle -GT- Gogeta VS Omega Shenron",
-    "ore_rimaste": 192,
+    "ore_rimaste": 168,
     "priorita": 2,
-    "stage": 6,
-    "stamina": 6,
+    "stage": 10,
+    "stamina": 10,
     "tipo": "Storia/evento"
+   },
+   {
+    "altri_premi": {
+     "Rush Medal": 65500,
+     "ZENKAI Rush Medal": 35
+    },
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "drop": [],
+    "fine": "mer 16/12 07:00",
+    "id": 40237,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/40237",
+    "lungo": false,
+    "motivo": "premi Z Power / Zenkai per alcuni personaggi",
+    "negozi": [
+     {
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": [
+       "You're stronger than I thought. I'm surprised. ×1 (150 Rush Medal, max 1)",
+       "Expand Equipment Limit ×1 (15.000 Rush Medal, max 20)",
+       "RUSH LIMITED! #2 Summon Ticket ×1 (4.000 Rush Medal, max 15)",
+       "Expand Equipment Limit ×1 (1 ZENKAI Rush Medal, max 20)",
+       "I wanna see teamwork! ×1 (5.000 Rush Medal, max 48)",
+       "Blueprint ×1 (3.500 Rush Medal, max 6)",
+       "A God Facing a God ×1 (3.500 Rush Medal)",
+       "A Nostalgic Weapon ×1 (1.000 Rush Medal)"
+      ],
+      "id": "40001",
+      "nome": "Ultra Space-Time Rush",
+      "proprio": false
+     }
+    ],
+    "nome": "ZENKAI Ultra Space-Time Rush",
+    "ore_rimaste": 336,
+    "priorita": 2,
+    "stage": 13,
+    "stamina": 0,
+    "tipo": "Rush"
    },
    {
     "altri_premi": {
@@ -662,69 +721,35 @@
      }
     ],
     "nome": "Superheroes of Justice: Gamma 1",
-    "ore_rimaste": 1032,
+    "ore_rimaste": 1008,
     "priorita": 2,
     "stage": 9,
     "stamina": 9,
     "tipo": "Storia/evento"
    },
    {
-    "altri_premi": {},
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "drop": [
-     "Multi-Z Power 100 (BLU)",
-     "Multi-Z Power 100 (GRN)",
-     "Multi-Z Power 100 (PUR)",
-     "Multi-Z Power 100 (YEL)",
-     "Multi-Z Power 100 (RED)"
-    ],
-    "fine": "mer 2/12 07:00",
-    "id": 19111,
-    "inizio": "mar 1/12 07:00",
-    "link": "https://dblegends.net/event/19111",
-    "lungo": false,
-    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "negozi": [],
-    "nome": "Transcend! Multi-Z Power Battle",
-    "ore_rimaste": 24,
-    "priorita": 3,
-    "stage": 5,
-    "stamina": 5,
-    "tipo": "Z Power"
-   },
-   {
     "altri_premi": {
-     "Huzzah! Character Exchange Ticket": 200,
-     "Rare Medal": 40
+     "Rare Medal": 13
     },
     "cc_diretti": 0,
     "cc_negozio": 0,
     "drop": [
-     "Huzzah! Character Exchange Ticket"
+     "Medaglia 11",
+     "Medaglia 25"
     ],
-    "fine": "mer 2/12 07:00",
-    "id": 103902,
-    "inizio": "sab 21/11 07:00",
-    "link": "https://dblegends.net/event/103902",
+    "fine": "gio 3/12 07:00",
+    "id": 7024,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/7024",
     "lungo": false,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "negozi": [
-     {
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [],
-      "id": "103901",
-      "nome": "Huzzah! Character Exchange Ticket Exchange",
-      "proprio": false
-     }
-    ],
-    "nome": "Huzzah! Operation Get Characters!",
+    "negozi": [],
+    "nome": "Dazzling! Bonus Battle Supreme Zeni",
     "ore_rimaste": 24,
     "priorita": 3,
-    "stage": 2,
-    "stamina": 3,
-    "tipo": "Storia/evento"
+    "stage": 1,
+    "stamina": 2,
+    "tipo": "Zeni"
    },
    {
     "altri_premi": {
@@ -741,7 +766,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Path to Friendship - Play Every Day and Raise Friendship Ranks! -",
-    "ore_rimaste": 96,
+    "ore_rimaste": 72,
     "priorita": 3,
     "stage": 1,
     "stamina": 1,
@@ -765,7 +790,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Boost Up Battle! Arts Cores",
-    "ore_rimaste": 96,
+    "ore_rimaste": 72,
     "priorita": 3,
     "stage": 4,
     "stamina": 31,
@@ -789,7 +814,7 @@
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
     "negozi": [],
     "nome": "Amazing Arts Seed Harvest Fest",
-    "ore_rimaste": 96,
+    "ore_rimaste": 72,
     "priorita": 3,
     "stage": 15,
     "stamina": 150,
@@ -819,11 +844,35 @@
      }
     ],
     "nome": "Equipment Selection Battle",
-    "ore_rimaste": 144,
+    "ore_rimaste": 120,
     "priorita": 3,
     "stage": 1,
     "stamina": 2,
     "tipo": "Equip"
+   },
+   {
+    "altri_premi": {
+     "Rare Medal": 40
+    },
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "drop": [
+     "Slot Remover",
+     "Equipment Medal"
+    ],
+    "fine": "sab 12/12 07:00",
+    "id": 103406,
+    "inizio": "mer 2/12 07:00",
+    "link": "https://dblegends.net/event/103406",
+    "lungo": false,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "negozi": [],
+    "nome": "Go For Red! - Play Daily For Slot Removers!! -",
+    "ore_rimaste": 240,
+    "priorita": 3,
+    "stage": 2,
+    "stamina": 2,
+    "tipo": "Storia/evento"
    },
    {
     "altri_premi": {
@@ -840,7 +889,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Ultimate Equipment Collection",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 103,
     "stamina": 103,
@@ -861,7 +910,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Goku the Saiyan's Battle Chronicles",
-    "ore_rimaste": 2880,
+    "ore_rimaste": 2856,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -884,7 +933,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "The Dreaded Ginyu Force",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 27,
     "stamina": 27,
@@ -906,7 +955,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Majin Buu's Revival",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 15,
     "stamina": 45,
@@ -928,7 +977,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Project Zero Mortals",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 12,
     "stamina": 36,
@@ -951,7 +1000,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Raditz Attacks!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 19,
     "stamina": 19,
@@ -974,7 +1023,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Nappa the Cruel!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 19,
     "stamina": 19,
@@ -997,7 +1046,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "The Advent of Frieza, the Universal Emperor!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 18,
     "stamina": 18,
@@ -1020,7 +1069,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Fierce Battle! Vegeta the Prince of Fate",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 18,
     "stamina": 18,
@@ -1048,7 +1097,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Long Ago...There Was a Small Encounter",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1067,7 +1116,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "LEGEND Test Battle",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 1,
     "stamina": 1,
@@ -1094,7 +1143,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Start Dash Bonus",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1146,7 +1195,7 @@
      }
     ],
     "nome": "Hands-On Training! Legends Power-Up School",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 10,
     "stamina": 10,
@@ -1168,7 +1217,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Joined Forces! A Life-or-Death Struggle!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 4,
     "stamina": 8,
@@ -1205,7 +1254,7 @@
      }
     ],
     "nome": "Comeback Choice Battle!!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 5,
     "stamina": 5,
@@ -1224,7 +1273,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Dynamic Area Battle",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 1,
     "stamina": 0,
@@ -1247,7 +1296,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "A Father-Son Bond A Fierce Fight to the Death!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 5,
     "stamina": 10,
@@ -1266,7 +1315,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Learn With Trunks! Path to Victory Battle Lecture!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 28,
     "stamina": 0,
@@ -1285,7 +1334,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Get the LEGENDS LIMITED Experience!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 1,
     "stamina": 0,
@@ -1311,7 +1360,7 @@
     "motivo": "evento lungo o permanente: quando hai stamina libera",
     "negozi": [],
     "nome": "Let's Fight!",
-    "ore_rimaste": 27033,
+    "ore_rimaste": 27009,
     "priorita": 3,
     "stage": 3,
     "stamina": 3,
@@ -1320,14 +1369,51 @@
   ],
   "fonte": "https://dblegends.net/events",
   "in_scadenza": [
-   "Black Friday Raid 2026",
-   "Another Future! The Android Menace",
-   "ZENKAI Ultra Space-Time Rush",
-   "Transcend! Multi-Z Power Battle",
-   "Huzzah! Operation Get Characters!"
+   "Dazzling! Bonus Battle Supreme Zeni"
   ],
-  "nota_coach": "1) Scade domani mer 2/12 alle 7:00 (24 ore): Black Friday Raid (1.420 CC, 0 stamina) e Another Future! The Android Menace (567 CC, 17 stamina). Chiudili oggi.\n2) La ZENKAI Ultra Space-Time Rush scade domani alle 7:00 (13 stage, 35 ZENKAI Rush Medal) per l'Awakening Z Power del personaggio Zenkai in squadra (max 70). La Rush Battle Magenta resta fino al 5/12.\n3) Scadono anche mer 2/12 Transcend! Multi-Z Power Battle e Huzzah! Operation Get Characters!. Festival Double-Up #2 (1 stamina) fino al 5/12 per fino a 1.600 CC dal negozio.\n4) Fino al 9/12: Co-Op VS Gamma 2 (0 stamina, negozio Dual Coin fino a 300 CC) e Legendary Raging Battle GT per le medaglie Festival Gold (fino a 8.000 CC in tutto).\n5) Novità DB degli ultimi giorni: 3 personaggi (1 LEGEND, 1 ULTRA, 1 SPARKING) e 4 equip.",
-  "prossimi": [],
-  "totale_cc": 11917
+  "nota_coach": "1) Scade sab 5/12 alle 7:00 (72 ore): Festival Double-Up #2 (1 stamina, negozio fino a 2.400 CC in tutto) e ZENKAI Rush Battle - Magenta - per l'Awakening Z Power del personaggio Zenkai in squadra (max 70).\n2) Fino a mer 9/12: Dual Raid VS Cell (0 stamina, 720 CC con il negozio), Cell: The Evolving Life Form Part II (567 CC, 17 stamina), Cabba (412 CC, 12 stamina) e Co-Op VS Gamma 2 (30 CC dai premi, medaglie Festival).\n3) La nuova ZENKAI Ultra Space-Time Rush (35 ZENKAI Rush Medal, 0 stamina) dura fino al 16/12: stessa Awakening Z Power.\n4) In arrivo: gio 3/12 Awaken! Zenkai Battle, ven 4/12 Supporter Level-Up Battle Mini, sab 5/12 Festival Double-Up #3 e le battaglie WEEKEND.\n5) Novità DB: 2 equip nuovi (1 Gold, 1 Platinum), nessuno per la squadra.",
+  "prossimi": [
+   {
+    "fine": "ven 4/12 07:00",
+    "id": 105452,
+    "inizio": "gio 3/12 07:00",
+    "link": "https://dblegends.net/event/105452",
+    "nome": "Awaken! Zenkai Battle",
+    "tipo": "Zenkai"
+   },
+   {
+    "fine": "sab 5/12 07:00",
+    "id": 105502,
+    "inizio": "ven 4/12 07:00",
+    "link": "https://dblegends.net/event/105502",
+    "nome": "Aid! Supporter Level-Up Battle! Mini",
+    "tipo": "Supporter"
+   },
+   {
+    "fine": "mar 8/12 07:00",
+    "id": 13012,
+    "inizio": "sab 5/12 07:00",
+    "link": "https://dblegends.net/event/13012",
+    "nome": "WEEKEND SPECIAL CHOICE!",
+    "tipo": "Weekend"
+   },
+   {
+    "fine": "mar 8/12 07:00",
+    "id": 14002,
+    "inizio": "sab 5/12 07:00",
+    "link": "https://dblegends.net/event/14002",
+    "nome": "WEEKEND Arts Boost Battle!",
+    "tipo": "Weekend"
+   },
+   {
+    "fine": "sab 12/12 07:00",
+    "id": 105603,
+    "inizio": "sab 5/12 07:00",
+    "link": "https://dblegends.net/event/105603",
+    "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #3",
+    "tipo": "Doppio premio"
+   }
+  ],
+  "totale_cc": 12579
  }
 }
