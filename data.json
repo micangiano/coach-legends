@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:29:06+0000",
+ "updated": "2026-12-19T11:50:46+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,14 +320,11 @@
   }
  ],
  "events": {
-  "data": "2026-12-18",
-  "aggiornato": "2026-12-18T13:28:50+0100",
+  "data": "2026-12-19",
+  "aggiornato": "2026-12-19T12:50:32+0100",
   "fonte": "https://dblegends.net/events",
   "totale_cc": 10307,
-  "in_scadenza": [
-   "Aid! Supporter Level-Up Battle! Mini",
-   "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #4"
-  ],
+  "in_scadenza": [],
   "eventi": [
    {
     "id": 23800,
@@ -335,7 +332,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 114,
+    "ore_rimaste": 90,
     "lungo": false,
     "stage": 17,
     "stamina": 17,
@@ -358,7 +355,7 @@
     "tipo": "Co-op",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 114,
+    "ore_rimaste": 90,
     "lungo": false,
     "stage": 3,
     "stamina": 0,
@@ -417,7 +414,7 @@
     "tipo": "Raid",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 114,
+    "ore_rimaste": 90,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -478,7 +475,7 @@
     "tipo": "Co-op",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 114,
+    "ore_rimaste": 90,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -535,7 +532,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 114,
+    "ore_rimaste": 90,
     "lungo": false,
     "stage": 10,
     "stamina": 10,
@@ -587,7 +584,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 25/11 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 618,
+    "ore_rimaste": 594,
     "lungo": false,
     "stage": 9,
     "stamina": 9,
@@ -618,51 +615,61 @@
     "link": "https://dblegends.net/event/100116"
    },
    {
-    "id": 105502,
-    "nome": "Aid! Supporter Level-Up Battle! Mini",
-    "tipo": "Supporter",
-    "inizio": "ven 18/12 07:00",
-    "fine": "sab 19/12 07:00",
-    "ore_rimaste": 18,
+    "id": 13014,
+    "nome": "WEEKEND SPECIAL CHOICE!",
+    "tipo": "Weekend",
+    "inizio": "sab 19/12 07:00",
+    "fine": "mar 22/12 07:00",
+    "ore_rimaste": 66,
     "lungo": false,
-    "stage": 1,
-    "stamina": 1,
+    "stage": 3,
+    "stamina": 3,
     "cc_diretti": 0,
     "cc_negozio": 0,
-    "altri_premi": {},
+    "altri_premi": {
+     "Rare Medal": 60
+    },
     "drop": [
-     "Supporter Level-Up Badge"
+     "Soul Exchange Medal",
+     "Fragment Exchange Medal"
     ],
-    "negozi": [
-     {
-      "id": "105501",
-      "nome": "Supporter Level-Up Badge Exchange",
-      "proprio": false,
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [
-       "Supporter [Dende] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Yajirobe] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Majuub] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Fortuneteller Baba] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [King Yemma] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Belmod] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Vegeta] ×1 (1 Supporter Level-Up Badge)",
-       "Supporter [Puar] ×1 (1 Supporter Level-Up Badge)"
-      ]
-     }
-    ],
+    "negozi": [],
     "priorita": 3,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/105502"
+    "link": "https://dblegends.net/event/13014"
    },
    {
-    "id": 105604,
-    "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #4",
+    "id": 14004,
+    "nome": "WEEKEND Arts Boost Battle!",
+    "tipo": "Weekend",
+    "inizio": "sab 19/12 07:00",
+    "fine": "mar 22/12 07:00",
+    "ore_rimaste": 66,
+    "lungo": false,
+    "stage": 6,
+    "stamina": 60,
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Rare Medal": 120
+    },
+    "drop": [
+     "Arts Sphere",
+     "Practice Arts Core +1 (Grade 1 or higher/lower than Grade 2)",
+     "Arts Core"
+    ],
+    "negozi": [],
+    "priorita": 3,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "link": "https://dblegends.net/event/14004"
+   },
+   {
+    "id": 105605,
+    "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #5",
     "tipo": "Doppio premio",
-    "inizio": "sab 12/12 07:00",
-    "fine": "sab 19/12 07:00",
-    "ore_rimaste": 18,
+    "inizio": "sab 19/12 07:00",
+    "fine": "sab 26/12 07:00",
+    "ore_rimaste": 162,
     "lungo": false,
     "stage": 4,
     "stamina": 1,
@@ -670,12 +677,12 @@
     "cc_negozio": 0,
     "altri_premi": {},
     "drop": [
-     "Medaglia 105604"
+     "Medaglia 105605"
     ],
     "negozi": [],
     "priorita": 3,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/105604"
+    "link": "https://dblegends.net/event/105605"
    },
    {
     "id": 40238,
@@ -683,7 +690,7 @@
     "tipo": "Rush",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 30/12 07:00",
-    "ore_rimaste": 282,
+    "ore_rimaste": 258,
     "lungo": false,
     "stage": 13,
     "stamina": 0,
@@ -723,7 +730,7 @@
     "tipo": "Equip",
     "inizio": "mer 3/8 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 103,
     "stamina": 103,
@@ -744,7 +751,7 @@
     "tipo": "Storia/evento",
     "inizio": "dom 11/10 16:45",
     "fine": "mer 31/3 08:00",
-    "ore_rimaste": 2466,
+    "ore_rimaste": 2442,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -765,7 +772,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 21/7 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 27,
     "stamina": 27,
@@ -788,7 +795,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/4 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 15,
     "stamina": 45,
@@ -810,7 +817,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 15/3 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 12,
     "stamina": 36,
@@ -832,7 +839,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 16/9 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -855,7 +862,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 14/10 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -878,7 +885,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -901,7 +908,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -924,7 +931,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -952,7 +959,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 1,
     "stamina": 1,
@@ -971,7 +978,7 @@
     "tipo": "Storia/evento",
     "inizio": "ven 13/11 04:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -998,7 +1005,7 @@
     "tipo": "Allenamento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1050,7 +1057,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 4,
     "stamina": 8,
@@ -1072,7 +1079,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 5,
     "stamina": 5,
@@ -1109,7 +1116,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 18/6 03:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1128,7 +1135,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 5,
     "stamina": 10,
@@ -1151,7 +1158,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 28,
     "stamina": 0,
@@ -1170,7 +1177,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 18/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1189,7 +1196,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 28/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26619,
+    "ore_rimaste": 26595,
     "lungo": true,
     "stage": 3,
     "stamina": 3,
@@ -1212,30 +1219,6 @@
   ],
   "prossimi": [
    {
-    "id": 13014,
-    "nome": "WEEKEND SPECIAL CHOICE!",
-    "tipo": "Weekend",
-    "inizio": "sab 19/12 07:00",
-    "fine": "mar 22/12 07:00",
-    "link": "https://dblegends.net/event/13014"
-   },
-   {
-    "id": 14004,
-    "nome": "WEEKEND Arts Boost Battle!",
-    "tipo": "Weekend",
-    "inizio": "sab 19/12 07:00",
-    "fine": "mar 22/12 07:00",
-    "link": "https://dblegends.net/event/14004"
-   },
-   {
-    "id": 105605,
-    "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #5",
-    "tipo": "Doppio premio",
-    "inizio": "sab 19/12 07:00",
-    "fine": "sab 26/12 07:00",
-    "link": "https://dblegends.net/event/105605"
-   },
-   {
     "id": 801302,
     "nome": "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
     "tipo": "Raid",
@@ -1250,8 +1233,16 @@
     "inizio": "lun 21/12 07:00",
     "fine": "mar 22/12 07:00",
     "link": "https://dblegends.net/event/19073"
+   },
+   {
+    "id": 19112,
+    "nome": "Transcend! Multi-Z Power Battle",
+    "tipo": "Z Power",
+    "inizio": "mar 22/12 07:00",
+    "fine": "mer 23/12 07:00",
+    "link": "https://dblegends.net/event/19112"
    }
   ],
-  "nota_coach": "1) Scadono entro 24 ore (fino a sab 19/12 07:00): Aid! Supporter Level-Up Battle! Mini e Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #4.\n2) Più Chrono Crystal: The Abominable Majin Buu! (567 CC, fino a mer 23/12 07:00).\n3) Chrono Crystal in palio negli eventi a tempo: 10.307.\n4) In arrivo: sab 19/12 07:00 WEEKEND SPECIAL CHOICE!, sab 19/12 07:00 WEEKEND Arts Boost Battle!, sab 19/12 07:00 Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #5 e altri 2."
+  "nota_coach": "1) Oggi non scade nessun evento a tempo.\n2) Più Chrono Crystal: The Abominable Majin Buu! (567 CC, fino a mer 23/12 07:00).\n3) Chrono Crystal in palio negli eventi a tempo: 10.307.\n4) In arrivo: dom 20/12 15:45 Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid, lun 21/12 07:00 Fortune! Festival Summon Ticket Acquisition Battle (un giorno solo) e mar 22/12 07:00 Transcend! Multi-Z Power Battle (un giorno solo)."
  }
 }
