@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:54:27+0000",
+ "updated": "2026-12-22T13:51:16+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,68 +320,26 @@
   }
  ],
  "events": {
-  "data": "2026-12-21",
-  "aggiornato": "2026-12-21T15:54:06+0100",
+  "data": "2026-12-22",
+  "aggiornato": "2026-12-22T14:50:56+0100",
   "fonte": "https://dblegends.net/events",
-  "totale_cc": 10517,
+  "totale_cc": 10307,
   "in_scadenza": [
-   "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
    "The Abominable Majin Buu!",
    "Festival Hyperdimensional Co-Op VS Majin Buu: Good",
    "Winter Holiday Gift Raid 2026",
    "Hyperdimensional Co-Op MAXIMUM VS Buu: Kid",
    "Legendary Raging Battle -Z- Goku VS Vegeta",
-   "Fortune! Festival Summon Ticket Acquisition Battle",
-   "WEEKEND SPECIAL CHOICE!",
-   "WEEKEND Arts Boost Battle!"
+   "Transcend! Multi-Z Power Battle"
   ],
   "eventi": [
-   {
-    "id": 801302,
-    "nome": "Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid",
-    "tipo": "Raid",
-    "inizio": "dom 20/12 15:45",
-    "fine": "mar 22/12 07:00",
-    "ore_rimaste": 15,
-    "lungo": false,
-    "stage": 1,
-    "stamina": 0,
-    "cc_diretti": 10,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Mini-Raid Medal": 21,
-     "Rare Medal": 100
-    },
-    "drop": [
-     "Mini-Raid Medal",
-     "Multi-Z Power 10",
-     "Equipment Medal"
-    ],
-    "negozi": [
-     {
-      "id": "80130",
-      "nome": "Mini-Raid Medal Exchange",
-      "proprio": false,
-      "cc": 200,
-      "cc_costo": {
-       "Mini-Raid Medal": 400
-      },
-      "consigliati": [
-       "Dragon Ball Super: Beerus Coin ×1 (100 Mini-Raid Medal, max 1)"
-      ]
-     }
-    ],
-    "priorita": 1,
-    "motivo": "scade tra 15 ore",
-    "link": "https://dblegends.net/event/801302"
-   },
    {
     "id": 23800,
     "nome": "The Abominable Majin Buu!",
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 17,
     "stamina": 17,
@@ -395,7 +353,7 @@
     "drop": [],
     "negozi": [],
     "priorita": 1,
-    "motivo": "567 Chrono Crystal in palio",
+    "motivo": "scade tra 16 ore",
     "link": "https://dblegends.net/event/23800"
    },
    {
@@ -404,7 +362,7 @@
     "tipo": "Co-op",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 3,
     "stamina": 0,
@@ -454,7 +412,7 @@
      }
     ],
     "priorita": 1,
-    "motivo": "medaglie per il negozio Dual Coin Exchange Shop (fino a 300 CC in tutto)",
+    "motivo": "scade tra 16 ore",
     "link": "https://dblegends.net/event/200146"
    },
    {
@@ -463,7 +421,7 @@
     "tipo": "Raid",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -515,7 +473,7 @@
      }
     ],
     "priorita": 1,
-    "motivo": "medaglie per il negozio Holiday Gift Raid Medal Exchange Shop (fino a 1.400 CC in tutto)",
+    "motivo": "scade tra 16 ore",
     "link": "https://dblegends.net/event/80139"
    },
    {
@@ -524,7 +482,7 @@
     "tipo": "Co-op",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -581,7 +539,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "mer 23/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 10,
     "stamina": 10,
@@ -633,7 +591,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 25/11 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 543,
+    "ore_rimaste": 520,
     "lungo": false,
     "stage": 9,
     "stamina": 9,
@@ -664,74 +622,29 @@
     "link": "https://dblegends.net/event/100116"
    },
    {
-    "id": 19073,
-    "nome": "Fortune! Festival Summon Ticket Acquisition Battle",
-    "tipo": "Biglietti evocazione",
-    "inizio": "lun 21/12 07:00",
-    "fine": "mar 22/12 07:00",
-    "ore_rimaste": 15,
+    "id": 19112,
+    "nome": "Transcend! Multi-Z Power Battle",
+    "tipo": "Z Power",
+    "inizio": "mar 22/12 07:00",
+    "fine": "mer 23/12 07:00",
+    "ore_rimaste": 16,
     "lungo": false,
-    "stage": 1,
-    "stamina": 1,
+    "stage": 5,
+    "stamina": 5,
     "cc_diretti": 0,
     "cc_negozio": 0,
     "altri_premi": {},
     "drop": [
-     "Summon Ticket"
+     "Multi-Z Power 100 (BLU)",
+     "Multi-Z Power 100 (GRN)",
+     "Multi-Z Power 100 (PUR)",
+     "Multi-Z Power 100 (YEL)",
+     "Multi-Z Power 100 (RED)"
     ],
     "negozi": [],
     "priorita": 3,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/19073"
-   },
-   {
-    "id": 13014,
-    "nome": "WEEKEND SPECIAL CHOICE!",
-    "tipo": "Weekend",
-    "inizio": "sab 19/12 07:00",
-    "fine": "mar 22/12 07:00",
-    "ore_rimaste": 15,
-    "lungo": false,
-    "stage": 3,
-    "stamina": 3,
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Rare Medal": 60
-    },
-    "drop": [
-     "Soul Exchange Medal",
-     "Fragment Exchange Medal"
-    ],
-    "negozi": [],
-    "priorita": 3,
-    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/13014"
-   },
-   {
-    "id": 14004,
-    "nome": "WEEKEND Arts Boost Battle!",
-    "tipo": "Weekend",
-    "inizio": "sab 19/12 07:00",
-    "fine": "mar 22/12 07:00",
-    "ore_rimaste": 15,
-    "lungo": false,
-    "stage": 6,
-    "stamina": 60,
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Rare Medal": 120
-    },
-    "drop": [
-     "Arts Sphere",
-     "Practice Arts Core +1 (Grade 1 or higher/lower than Grade 2)",
-     "Arts Core"
-    ],
-    "negozi": [],
-    "priorita": 3,
-    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/14004"
+    "link": "https://dblegends.net/event/19112"
    },
    {
     "id": 105605,
@@ -739,7 +652,7 @@
     "tipo": "Doppio premio",
     "inizio": "sab 19/12 07:00",
     "fine": "sab 26/12 07:00",
-    "ore_rimaste": 111,
+    "ore_rimaste": 88,
     "lungo": false,
     "stage": 4,
     "stamina": 1,
@@ -760,7 +673,7 @@
     "tipo": "Rush",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 30/12 07:00",
-    "ore_rimaste": 207,
+    "ore_rimaste": 184,
     "lungo": false,
     "stage": 13,
     "stamina": 0,
@@ -800,7 +713,7 @@
     "tipo": "Equip",
     "inizio": "mer 3/8 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 103,
     "stamina": 103,
@@ -821,7 +734,7 @@
     "tipo": "Storia/evento",
     "inizio": "dom 11/10 16:45",
     "fine": "mer 31/3 08:00",
-    "ore_rimaste": 2391,
+    "ore_rimaste": 2368,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -842,7 +755,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 21/7 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 27,
     "stamina": 27,
@@ -865,7 +778,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/4 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 15,
     "stamina": 45,
@@ -887,7 +800,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 15/3 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 12,
     "stamina": 36,
@@ -909,7 +822,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 16/9 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -932,7 +845,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 14/10 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -955,7 +868,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -978,7 +891,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -1001,7 +914,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1029,7 +942,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 1,
     "stamina": 1,
@@ -1048,7 +961,7 @@
     "tipo": "Storia/evento",
     "inizio": "ven 13/11 04:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1075,7 +988,7 @@
     "tipo": "Allenamento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1127,7 +1040,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 4,
     "stamina": 8,
@@ -1149,7 +1062,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 5,
     "stamina": 5,
@@ -1186,7 +1099,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 18/6 03:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1205,7 +1118,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 5,
     "stamina": 10,
@@ -1228,7 +1141,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 28,
     "stamina": 0,
@@ -1247,7 +1160,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 18/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1266,7 +1179,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 28/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26544,
+    "ore_rimaste": 26521,
     "lungo": true,
     "stage": 3,
     "stamina": 3,
@@ -1287,16 +1200,7 @@
     "link": "https://dblegends.net/event/19007"
    }
   ],
-  "prossimi": [
-   {
-    "id": 19112,
-    "nome": "Transcend! Multi-Z Power Battle",
-    "tipo": "Z Power",
-    "inizio": "mar 22/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "link": "https://dblegends.net/event/19112"
-   }
-  ],
-  "nota_coach": "1) Scadono entro 24 ore (fino a mar 22/12 07:00): Dragon Ball Super: Beerus Japanese Premiere Celebration! Exciting Bonus Mini Raid, Fortune! Festival Summon Ticket Acquisition Battle, WEEKEND SPECIAL CHOICE! e WEEKEND Arts Boost Battle!.\n2) Entro 3 giorni: The Abominable Majin Buu! (fino a mer 23/12 07:00), Festival Hyperdimensional Co-Op VS Majin Buu: Good (fino a mer 23/12 07:00), Winter Holiday Gift Raid 2026 (fino a mer 23/12 07:00), Hyperdimensional Co-Op MAXIMUM VS Buu: Kid (fino a mer 23/12 07:00) e altri 1.\n3) Chrono Crystal in palio negli eventi a tempo: 10.517.\n4) In arrivo: mar 22/12 07:00 Transcend! Multi-Z Power Battle (un giorno solo)."
+  "prossimi": [],
+  "nota_coach": "1) Scadono entro 24 ore (fino a mer 23/12 07:00): The Abominable Majin Buu!, Festival Hyperdimensional Co-Op VS Majin Buu: Good, Winter Holiday Gift Raid 2026, Hyperdimensional Co-Op MAXIMUM VS Buu: Kid e altri 2.\n2) Chrono Crystal in palio negli eventi a tempo: 10.307.\n3) Nessun evento in arrivo nei prossimi 3 giorni."
  }
 }
