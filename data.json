@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:51:16+0000",
+ "updated": "2026-12-23T13:34:14+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,56 +320,134 @@
   }
  ],
  "events": {
-  "data": "2026-12-22",
-  "aggiornato": "2026-12-22T14:50:56+0100",
+  "data": "2026-12-23",
+  "aggiornato": "2026-12-23T14:33:52+0100",
   "fonte": "https://dblegends.net/events",
-  "totale_cc": 10307,
+  "totale_cc": 11111,
   "in_scadenza": [
-   "The Abominable Majin Buu!",
-   "Festival Hyperdimensional Co-Op VS Majin Buu: Good",
-   "Winter Holiday Gift Raid 2026",
-   "Hyperdimensional Co-Op MAXIMUM VS Buu: Kid",
-   "Legendary Raging Battle -Z- Goku VS Vegeta",
-   "Transcend! Multi-Z Power Battle"
+   "Dazzling! Bonus Battle Supreme Zeni"
   ],
   "eventi": [
    {
-    "id": 23800,
-    "nome": "The Abominable Majin Buu!",
+    "id": 24,
+    "nome": "Ultimate Battle! Wicked Warrior Turles",
     "tipo": "Storia/evento",
-    "inizio": "mer 9/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "ore_rimaste": 16,
+    "inizio": "mer 23/12 07:00",
+    "fine": "gio 31/12 07:00",
+    "ore_rimaste": 184,
     "lungo": false,
-    "stage": 17,
-    "stamina": 17,
-    "cc_diretti": 567,
+    "stage": 13,
+    "stamina": 13,
+    "cc_diretti": 433,
     "cc_negozio": 0,
     "altri_premi": {
-     "Training Item": 74,
-     "Title": 1,
-     "Rare Medal": 170
+     "Rare Medal": 130
     },
     "drop": [],
     "negozi": [],
-    "priorita": 1,
-    "motivo": "scade tra 16 ore",
-    "link": "https://dblegends.net/event/23800"
+    "priorita": 2,
+    "motivo": "433 Chrono Crystal in palio",
+    "link": "https://dblegends.net/event/24"
    },
    {
-    "id": 200146,
-    "nome": "Festival Hyperdimensional Co-Op VS Majin Buu: Good",
-    "tipo": "Co-op",
-    "inizio": "mer 9/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "ore_rimaste": 16,
+    "id": 26300,
+    "nome": "A Saiyan's Pride Super Saiyan Cabba",
+    "tipo": "Storia/evento",
+    "inizio": "mer 23/12 07:00",
+    "fine": "gio 31/12 07:00",
+    "ore_rimaste": 184,
     "lungo": false,
-    "stage": 3,
-    "stamina": 0,
-    "cc_diretti": 30,
+    "stage": 8,
+    "stamina": 8,
+    "cc_diretti": 248,
     "cc_negozio": 0,
     "altri_premi": {
-     "Dual Coin": 1280
+     "Training Item": 31,
+     "Rare Medal": 80
+    },
+    "drop": [],
+    "negozi": [],
+    "priorita": 2,
+    "motivo": "248 Chrono Crystal in palio",
+    "link": "https://dblegends.net/event/26300"
+   },
+   {
+    "id": 80140,
+    "nome": "Winter Holiday Gift Raid 2026",
+    "tipo": "Raid",
+    "inizio": "mer 23/12 07:00",
+    "fine": "gio 31/12 07:00",
+    "ore_rimaste": 184,
+    "lungo": false,
+    "stage": 1,
+    "stamina": 0,
+    "cc_diretti": 10,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Holiday Gift Raid Medal III": 125
+    },
+    "drop": [
+     "Holiday Gift Raid Medal III",
+     "Festival Medal 2026 (Silver)",
+     "Multi-Z Power 10",
+     "Equipment Medal"
+    ],
+    "negozi": [
+     {
+      "id": "50126",
+      "nome": "Festival Medal 2026 (Silver) Exchange Shop",
+      "proprio": false,
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": [
+       "Sleeves [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "Background [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "Background [Legends Festival 2026] [Black] ×1 (10 Festival Medal 2026 (Silver), max 1)",
+       "LEGENDS FESTIVAL 2026 LEGENDS LIMITED Guaranteed Summon Ticket ×1 (100 Festival Medal 2026 (Silver), max 5)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (10 Festival Medal 2026 (Silver), max 50)",
+       "Festival Plate 2026 ×1 (3 Festival Medal 2026 (Silver), max 100)"
+      ]
+     },
+     {
+      "id": "80138",
+      "nome": "Holiday Gift Raid Medal Exchange Shop",
+      "proprio": false,
+      "cc": 2100,
+      "cc_costo": {
+       "Holiday Gift Raid Medal": 2400,
+       "Holiday Gift Raid Medal II": 2400,
+       "Holiday Gift Raid Medal III": 2400
+      },
+      "consigliati": [
+       "Item 11 ×1 (100 Holiday Gift Raid Medal, max 1)",
+       "Festival Medal 2026 (Gold) ×1 (1.000 Holiday Gift Raid Medal, max 3)",
+       "Gift Exchange Ticket ×1 (300 Holiday Gift Raid Medal, max 5)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Holiday Gift Raid Medal, max 20)",
+       "Festival Medal 2026 (Gold) ×1 (1.000 Holiday Gift Raid Medal II, max 3)",
+       "Gift Exchange Ticket ×1 (300 Holiday Gift Raid Medal II, max 5)",
+       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Holiday Gift Raid Medal II, max 20)",
+       "Festival Medal 2026 (Gold) ×1 (1.000 Holiday Gift Raid Medal III, max 3)"
+      ]
+     }
+    ],
+    "priorita": 2,
+    "motivo": "medaglie per il negozio Holiday Gift Raid Medal Exchange Shop (fino a 2.100 CC in tutto)",
+    "link": "https://dblegends.net/event/80140"
+   },
+   {
+    "id": 200148,
+    "nome": "Festival Hyperdimensional Choice Co-Op Special 2026",
+    "tipo": "Co-op",
+    "inizio": "mer 23/12 07:00",
+    "fine": "mer 13/1 07:00",
+    "ore_rimaste": 496,
+    "lungo": false,
+    "stage": 2,
+    "stamina": 0,
+    "cc_diretti": 20,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Dual Coin": 690
     },
     "drop": [
      "Dual Coin",
@@ -411,147 +489,29 @@
       ]
      }
     ],
-    "priorita": 1,
-    "motivo": "scade tra 16 ore",
-    "link": "https://dblegends.net/event/200146"
+    "priorita": 2,
+    "motivo": "medaglie per il negozio Dual Coin Exchange Shop (fino a 300 CC in tutto)",
+    "link": "https://dblegends.net/event/200148"
    },
    {
-    "id": 80139,
-    "nome": "Winter Holiday Gift Raid 2026",
-    "tipo": "Raid",
-    "inizio": "mer 16/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "ore_rimaste": 16,
-    "lungo": false,
-    "stage": 1,
-    "stamina": 0,
-    "cc_diretti": 10,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Holiday Gift Raid Medal II": 125
-    },
-    "drop": [
-     "Holiday Gift Raid Medal II",
-     "Festival Medal 2026 (Silver)",
-     "Multi-Z Power 10",
-     "Equipment Medal"
-    ],
-    "negozi": [
-     {
-      "id": "50126",
-      "nome": "Festival Medal 2026 (Silver) Exchange Shop",
-      "proprio": false,
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [
-       "Sleeves [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "Background [Legends Festival 2026] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "Background [Legends Festival 2026] [Black] ×1 (10 Festival Medal 2026 (Silver), max 1)",
-       "LEGENDS FESTIVAL 2026 LEGENDS LIMITED Guaranteed Summon Ticket ×1 (100 Festival Medal 2026 (Silver), max 5)",
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (10 Festival Medal 2026 (Silver), max 50)",
-       "Festival Plate 2026 ×1 (3 Festival Medal 2026 (Silver), max 100)"
-      ]
-     },
-     {
-      "id": "80138",
-      "nome": "Holiday Gift Raid Medal Exchange Shop",
-      "proprio": false,
-      "cc": 1400,
-      "cc_costo": {
-       "Holiday Gift Raid Medal": 2400,
-       "Holiday Gift Raid Medal II": 2400
-      },
-      "consigliati": [
-       "Item 11 ×1 (100 Holiday Gift Raid Medal, max 1)",
-       "Festival Medal 2026 (Gold) ×1 (1.000 Holiday Gift Raid Medal, max 3)",
-       "Gift Exchange Ticket ×1 (300 Holiday Gift Raid Medal, max 5)",
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Holiday Gift Raid Medal, max 20)",
-       "Festival Medal 2026 (Gold) ×1 (1.000 Holiday Gift Raid Medal II, max 3)",
-       "Gift Exchange Ticket ×1 (300 Holiday Gift Raid Medal II, max 5)",
-       "Collect 100 to Play! LEGENDS FESTIVAL 2026 100x Summon Ticket ×1 (50 Holiday Gift Raid Medal II, max 20)"
-      ]
-     }
-    ],
-    "priorita": 1,
-    "motivo": "scade tra 16 ore",
-    "link": "https://dblegends.net/event/80139"
-   },
-   {
-    "id": 200147,
-    "nome": "Hyperdimensional Co-Op MAXIMUM VS Buu: Kid",
-    "tipo": "Co-op",
-    "inizio": "mer 16/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "ore_rimaste": 16,
-    "lungo": false,
-    "stage": 1,
-    "stamina": 0,
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Title": 1,
-     "Dual Coin": 400,
-     "Summon Ticket": 1,
-     "Festival Medal 2026 (Gold)": 1
-    },
-    "drop": [
-     "Dual Coin",
-     "Equipment Medal"
-    ],
-    "negozi": [
-     {
-      "id": "50125",
-      "nome": "Festival Medal 2026 (Gold) Exchange Shop",
-      "proprio": false,
-      "cc": 8000,
-      "cc_costo": {
-       "Festival Medal 2026 (Gold)": 80
-      },
-      "consigliati": []
-     },
-     {
-      "id": "70000",
-      "nome": "Dual Coin Exchange Shop",
-      "proprio": false,
-      "cc": 300,
-      "cc_costo": {
-       "Dual Coin": 4500
-      },
-      "consigliati": [
-       "Expand Equipment Limit ×1 (1.000 Dual Coin, max 10)",
-       "Slot Remover ×1 (10 Dual Coin, max 200)",
-       "Fragment Exchange Medal ×1 (10 Dual Coin, max 50)",
-       "Expand Equipment Limit ×1 (10 Great Dual Coin, max 30)",
-       "Sleeves [Super Saiyan Broly (DBL07-07S)] ×1 (10 Great Dual Coin, max 1)",
-       "Sleeves [Gogeta (DBL10-11S)] ×1 (10 Great Dual Coin, max 1)",
-       "Expand Equipment Limit ×1 (15 Great Dual Coin, max 20)",
-       "Slot Remover ×1 (3 Great Dual Coin)"
-      ]
-     }
-    ],
-    "priorita": 1,
-    "motivo": "medaglie per il negozio Festival Medal 2026 (Gold) Exchange Shop (fino a 8.000 CC in tutto)",
-    "link": "https://dblegends.net/event/200147"
-   },
-   {
-    "id": 100118,
-    "nome": "Legendary Raging Battle -Z- Goku VS Vegeta",
+    "id": 100119,
+    "nome": "Festival Dramatic Battle",
     "tipo": "Storia/evento",
-    "inizio": "mer 9/12 07:00",
-    "fine": "mer 23/12 07:00",
-    "ore_rimaste": 16,
+    "inizio": "mer 23/12 07:00",
+    "fine": "mer 13/1 07:00",
+    "ore_rimaste": 496,
     "lungo": false,
-    "stage": 10,
-    "stamina": 10,
+    "stage": 3,
+    "stamina": 3,
     "cc_diretti": 0,
     "cc_negozio": 0,
     "altri_premi": {
-     "Slot Remover": 120,
-     "Title": 2,
-     "Festival Medal 2026 (Gold)": 4,
-     "Seed Exchange Medal": 26,
-     "Festival Medal 2026 (Silver)": 60,
-     "Rare Medal": 100
+     "Festival Medal 2026 (Silver)": 15,
+     "Slot Remover": 30,
+     "Festival Medal 2026 (Gold)": 2,
+     "Item": 1,
+     "Summon Ticket": 15,
+     "Title": 2
     },
     "drop": [],
     "negozi": [
@@ -581,9 +541,9 @@
       ]
      }
     ],
-    "priorita": 1,
+    "priorita": 2,
     "motivo": "medaglie per il negozio Festival Medal 2026 (Gold) Exchange Shop (fino a 8.000 CC in tutto)",
-    "link": "https://dblegends.net/event/100118"
+    "link": "https://dblegends.net/event/100119"
    },
    {
     "id": 100116,
@@ -591,7 +551,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 25/11 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 520,
+    "ore_rimaste": 496,
     "lungo": false,
     "stage": 9,
     "stamina": 9,
@@ -622,29 +582,28 @@
     "link": "https://dblegends.net/event/100116"
    },
    {
-    "id": 19112,
-    "nome": "Transcend! Multi-Z Power Battle",
-    "tipo": "Z Power",
-    "inizio": "mar 22/12 07:00",
-    "fine": "mer 23/12 07:00",
+    "id": 7023,
+    "nome": "Dazzling! Bonus Battle Supreme Zeni",
+    "tipo": "Zeni",
+    "inizio": "mer 23/12 07:00",
+    "fine": "gio 24/12 07:00",
     "ore_rimaste": 16,
     "lungo": false,
-    "stage": 5,
-    "stamina": 5,
+    "stage": 1,
+    "stamina": 2,
     "cc_diretti": 0,
     "cc_negozio": 0,
-    "altri_premi": {},
+    "altri_premi": {
+     "Rare Medal": 13
+    },
     "drop": [
-     "Multi-Z Power 100 (BLU)",
-     "Multi-Z Power 100 (GRN)",
-     "Multi-Z Power 100 (PUR)",
-     "Multi-Z Power 100 (YEL)",
-     "Multi-Z Power 100 (RED)"
+     "Medaglia 11",
+     "Medaglia 25"
     ],
     "negozi": [],
     "priorita": 3,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/19112"
+    "link": "https://dblegends.net/event/7023"
    },
    {
     "id": 105605,
@@ -652,7 +611,7 @@
     "tipo": "Doppio premio",
     "inizio": "sab 19/12 07:00",
     "fine": "sab 26/12 07:00",
-    "ore_rimaste": 88,
+    "ore_rimaste": 64,
     "lungo": false,
     "stage": 4,
     "stamina": 1,
@@ -668,12 +627,45 @@
     "link": "https://dblegends.net/event/105605"
    },
    {
+    "id": 103902,
+    "nome": "Huzzah! Operation Get Characters!",
+    "tipo": "Storia/evento",
+    "inizio": "mer 23/12 07:00",
+    "fine": "mer 30/12 07:00",
+    "ore_rimaste": 160,
+    "lungo": false,
+    "stage": 2,
+    "stamina": 3,
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Huzzah! Character Exchange Ticket": 200,
+     "Rare Medal": 40
+    },
+    "drop": [
+     "Huzzah! Character Exchange Ticket"
+    ],
+    "negozi": [
+     {
+      "id": "103901",
+      "nome": "Huzzah! Character Exchange Ticket Exchange",
+      "proprio": false,
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": []
+     }
+    ],
+    "priorita": 3,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "link": "https://dblegends.net/event/103902"
+   },
+   {
     "id": 40238,
     "nome": "ZENKAI Ultra Space-Time Rush",
     "tipo": "Rush",
     "inizio": "mer 16/12 07:00",
     "fine": "mer 30/12 07:00",
-    "ore_rimaste": 184,
+    "ore_rimaste": 160,
     "lungo": false,
     "stage": 13,
     "stamina": 0,
@@ -708,19 +700,84 @@
     "link": "https://dblegends.net/event/40238"
    },
    {
+    "id": 19225,
+    "nome": "Leave It to Pan! Operation: Energize!!",
+    "tipo": "Storia/evento",
+    "inizio": "mer 23/12 07:00",
+    "fine": "sab 2/1 07:00",
+    "ore_rimaste": 232,
+    "lungo": false,
+    "stage": 2,
+    "stamina": 2,
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Rare Medal": 40
+    },
+    "drop": [
+     "Energy",
+     "Skip Ticket"
+    ],
+    "negozi": [],
+    "priorita": 3,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "link": "https://dblegends.net/event/19225"
+   },
+   {
+    "id": 60154,
+    "nome": "ZENKAI Rush Battle - Super Saiyan 3 Vegeta -",
+    "tipo": "Rush",
+    "inizio": "mer 23/12 07:00",
+    "fine": "mer 6/1 07:00",
+    "ore_rimaste": 328,
+    "lungo": false,
+    "stage": 1,
+    "stamina": 0,
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "altri_premi": {},
+    "drop": [
+     "Chrono Crystal",
+     "Slot Remover",
+     "Rush Medal"
+    ],
+    "negozi": [
+     {
+      "id": "40001",
+      "nome": "Ultra Space-Time Rush",
+      "proprio": false,
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": [
+       "You're stronger than I thought. I'm surprised. ×1 (150 Rush Medal, max 1)",
+       "Expand Equipment Limit ×1 (15.000 Rush Medal, max 20)",
+       "RUSH LIMITED! #2 Summon Ticket ×1 (4.000 Rush Medal, max 15)",
+       "Expand Equipment Limit ×1 (1 ZENKAI Rush Medal, max 20)",
+       "I wanna see teamwork! ×1 (5.000 Rush Medal, max 48)",
+       "Blueprint ×1 (3.500 Rush Medal, max 6)",
+       "A God Facing a God ×1 (3.500 Rush Medal)",
+       "A Nostalgic Weapon ×1 (1.000 Rush Medal)"
+      ]
+     }
+    ],
+    "priorita": 3,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "link": "https://dblegends.net/event/60154"
+   },
+   {
     "id": 8002,
     "nome": "Ultimate Equipment Collection",
     "tipo": "Equip",
     "inizio": "mer 3/8 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
-    "stage": 103,
-    "stamina": 103,
-    "cc_diretti": 1030,
+    "stage": 104,
+    "stamina": 104,
+    "cc_diretti": 1040,
     "cc_negozio": 0,
     "altri_premi": {
-     "Equipment Medal": 1339
+     "Equipment Medal": 1352
     },
     "drop": [],
     "negozi": [],
@@ -734,7 +791,7 @@
     "tipo": "Storia/evento",
     "inizio": "dom 11/10 16:45",
     "fine": "mer 31/3 08:00",
-    "ore_rimaste": 2368,
+    "ore_rimaste": 2344,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -755,7 +812,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 21/7 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 27,
     "stamina": 27,
@@ -778,7 +835,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/4 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 15,
     "stamina": 45,
@@ -800,7 +857,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 15/3 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 12,
     "stamina": 36,
@@ -822,7 +879,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 16/9 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -845,7 +902,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 14/10 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -868,7 +925,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -891,7 +948,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -914,7 +971,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -942,7 +999,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 1,
     "stamina": 1,
@@ -961,7 +1018,7 @@
     "tipo": "Storia/evento",
     "inizio": "ven 13/11 04:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -988,7 +1045,7 @@
     "tipo": "Allenamento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1040,7 +1097,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 4,
     "stamina": 8,
@@ -1062,7 +1119,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 5,
     "stamina": 5,
@@ -1099,7 +1156,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 18/6 03:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1118,7 +1175,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 5,
     "stamina": 10,
@@ -1141,7 +1198,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 28,
     "stamina": 0,
@@ -1160,7 +1217,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 18/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1179,7 +1236,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 28/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26521,
+    "ore_rimaste": 26497,
     "lungo": true,
     "stage": 3,
     "stamina": 3,
@@ -1200,7 +1257,56 @@
     "link": "https://dblegends.net/event/19007"
    }
   ],
-  "prossimi": [],
-  "nota_coach": "1) Scadono entro 24 ore (fino a mer 23/12 07:00): The Abominable Majin Buu!, Festival Hyperdimensional Co-Op VS Majin Buu: Good, Winter Holiday Gift Raid 2026, Hyperdimensional Co-Op MAXIMUM VS Buu: Kid e altri 2.\n2) Chrono Crystal in palio negli eventi a tempo: 10.307.\n3) Nessun evento in arrivo nei prossimi 3 giorni."
+  "prossimi": [
+   {
+    "id": 80141,
+    "nome": "The God of Destruction Descends! Winter Holiday Special Gift Raid 2026",
+    "tipo": "Raid",
+    "inizio": "gio 24/12 07:00",
+    "fine": "sab 26/12 07:00",
+    "link": "https://dblegends.net/event/80141"
+   },
+   {
+    "id": 105451,
+    "nome": "Awaken! Zenkai Battle",
+    "tipo": "Zenkai",
+    "inizio": "gio 24/12 07:00",
+    "fine": "ven 25/12 07:00",
+    "link": "https://dblegends.net/event/105451"
+   },
+   {
+    "id": 105501,
+    "nome": "Aid! Supporter Level-Up Battle! Mini",
+    "tipo": "Supporter",
+    "inizio": "ven 25/12 07:00",
+    "fine": "sab 26/12 07:00",
+    "link": "https://dblegends.net/event/105501"
+   },
+   {
+    "id": 13011,
+    "nome": "WEEKEND SPECIAL CHOICE!",
+    "tipo": "Weekend",
+    "inizio": "sab 26/12 07:00",
+    "fine": "mar 29/12 07:00",
+    "link": "https://dblegends.net/event/13011"
+   },
+   {
+    "id": 14001,
+    "nome": "WEEKEND Arts Boost Battle!",
+    "tipo": "Weekend",
+    "inizio": "sab 26/12 07:00",
+    "fine": "mar 29/12 07:00",
+    "link": "https://dblegends.net/event/14001"
+   },
+   {
+    "id": 105606,
+    "nome": "Clear Tomorrow for 2x Rewards! Festival Double-Up Battle #6",
+    "tipo": "Doppio premio",
+    "inizio": "sab 26/12 07:00",
+    "fine": "sab 2/1 07:00",
+    "link": "https://dblegends.net/event/105606"
+   }
+  ],
+  "nota_coach": "1) Scadono entro 24 ore (fino a gio 24/12 07:00): Dazzling! Bonus Battle Supreme Zeni.\n2) Più Chrono Crystal: Ultimate Battle! Wicked Warrior Turles (433 CC, fino a gio 31/12 07:00).\n3) Chrono Crystal in palio negli eventi a tempo: 11.111.\n4) In arrivo: gio 24/12 07:00 The God of Destruction Descends! Winter Holiday Special Gift Raid 2026, gio 24/12 07:00 Awaken! Zenkai Battle (un giorno solo), ven 25/12 07:00 Aid! Supporter Level-Up Battle! Mini (un giorno solo) e altri 3."
  }
 }
