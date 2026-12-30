@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:53:19+0000",
+ "updated": "2026-12-30T14:00:41+0000",
  "profile": {
   "name": "Il tuo coach",
   "goal": "difesa e cambi: perdere meno personaggi, soprattutto quelli che non rinascono",
@@ -320,17 +320,15 @@
   }
  ],
  "events": {
-  "data": "2026-12-29",
-  "aggiornato": "2026-12-29T15:52:57+0100",
+  "data": "2026-12-30",
+  "aggiornato": "2026-12-30T15:00:25+0100",
   "fonte": "https://dblegends.net/events",
   "totale_cc": 11111,
   "in_scadenza": [
    "Ultimate Battle! Wicked Warrior Turles",
-   "Winter Holiday Gift Raid 2026",
    "A Saiyan's Pride Super Saiyan Cabba",
-   "Transcend! Multi-Z Power Battle",
-   "Huzzah! Operation Get Characters!",
-   "ZENKAI Ultra Space-Time Rush"
+   "Winter Holiday Gift Raid 2026",
+   "Dazzling! Bonus Battle Supreme Zeni"
   ],
   "eventi": [
    {
@@ -339,7 +337,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 23/12 07:00",
     "fine": "gio 31/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 13,
     "stamina": 13,
@@ -351,8 +349,30 @@
     "drop": [],
     "negozi": [],
     "priorita": 1,
-    "motivo": "433 Chrono Crystal in palio",
+    "motivo": "scade tra 15 ore",
     "link": "https://dblegends.net/event/24"
+   },
+   {
+    "id": 26300,
+    "nome": "A Saiyan's Pride Super Saiyan Cabba",
+    "tipo": "Storia/evento",
+    "inizio": "mer 23/12 07:00",
+    "fine": "gio 31/12 07:00",
+    "ore_rimaste": 16,
+    "lungo": false,
+    "stage": 8,
+    "stamina": 8,
+    "cc_diretti": 248,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Training Item": 31,
+     "Rare Medal": 80
+    },
+    "drop": [],
+    "negozi": [],
+    "priorita": 1,
+    "motivo": "scade tra 15 ore",
+    "link": "https://dblegends.net/event/26300"
    },
    {
     "id": 80140,
@@ -360,7 +380,7 @@
     "tipo": "Raid",
     "inizio": "mer 23/12 07:00",
     "fine": "gio 31/12 07:00",
-    "ore_rimaste": 39,
+    "ore_rimaste": 16,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -414,30 +434,8 @@
      }
     ],
     "priorita": 1,
-    "motivo": "medaglie per il negozio Holiday Gift Raid Medal Exchange Shop (fino a 2.100 CC in tutto)",
+    "motivo": "scade tra 15 ore",
     "link": "https://dblegends.net/event/80140"
-   },
-   {
-    "id": 26300,
-    "nome": "A Saiyan's Pride Super Saiyan Cabba",
-    "tipo": "Storia/evento",
-    "inizio": "mer 23/12 07:00",
-    "fine": "gio 31/12 07:00",
-    "ore_rimaste": 39,
-    "lungo": false,
-    "stage": 8,
-    "stamina": 8,
-    "cc_diretti": 248,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Training Item": 31,
-     "Rare Medal": 80
-    },
-    "drop": [],
-    "negozi": [],
-    "priorita": 2,
-    "motivo": "248 Chrono Crystal in palio",
-    "link": "https://dblegends.net/event/26300"
    },
    {
     "id": 200148,
@@ -445,7 +443,7 @@
     "tipo": "Co-op",
     "inizio": "mer 23/12 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 351,
+    "ore_rimaste": 328,
     "lungo": false,
     "stage": 2,
     "stamina": 0,
@@ -504,7 +502,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 23/12 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 351,
+    "ore_rimaste": 328,
     "lungo": false,
     "stage": 3,
     "stamina": 3,
@@ -556,7 +554,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 25/11 07:00",
     "fine": "mer 13/1 07:00",
-    "ore_rimaste": 351,
+    "ore_rimaste": 328,
     "lungo": false,
     "stage": 9,
     "stamina": 9,
@@ -587,102 +585,28 @@
     "link": "https://dblegends.net/event/100116"
    },
    {
-    "id": 19111,
-    "nome": "Transcend! Multi-Z Power Battle",
-    "tipo": "Z Power",
-    "inizio": "mar 29/12 07:00",
-    "fine": "mer 30/12 07:00",
-    "ore_rimaste": 15,
+    "id": 7024,
+    "nome": "Dazzling! Bonus Battle Supreme Zeni",
+    "tipo": "Zeni",
+    "inizio": "mer 30/12 07:00",
+    "fine": "gio 31/12 07:00",
+    "ore_rimaste": 16,
     "lungo": false,
-    "stage": 5,
-    "stamina": 5,
+    "stage": 1,
+    "stamina": 2,
     "cc_diretti": 0,
     "cc_negozio": 0,
-    "altri_premi": {},
+    "altri_premi": {
+     "Rare Medal": 13
+    },
     "drop": [
-     "Multi-Z Power 100 (BLU)",
-     "Multi-Z Power 100 (GRN)",
-     "Multi-Z Power 100 (PUR)",
-     "Multi-Z Power 100 (YEL)",
-     "Multi-Z Power 100 (RED)"
+     "Medaglia 11",
+     "Medaglia 25"
     ],
     "negozi": [],
     "priorita": 3,
     "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/19111"
-   },
-   {
-    "id": 103902,
-    "nome": "Huzzah! Operation Get Characters!",
-    "tipo": "Storia/evento",
-    "inizio": "mer 23/12 07:00",
-    "fine": "mer 30/12 07:00",
-    "ore_rimaste": 15,
-    "lungo": false,
-    "stage": 2,
-    "stamina": 3,
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Huzzah! Character Exchange Ticket": 200,
-     "Rare Medal": 40
-    },
-    "drop": [
-     "Huzzah! Character Exchange Ticket"
-    ],
-    "negozi": [
-     {
-      "id": "103901",
-      "nome": "Huzzah! Character Exchange Ticket Exchange",
-      "proprio": false,
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": []
-     }
-    ],
-    "priorita": 3,
-    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/103902"
-   },
-   {
-    "id": 40238,
-    "nome": "ZENKAI Ultra Space-Time Rush",
-    "tipo": "Rush",
-    "inizio": "mer 16/12 07:00",
-    "fine": "mer 30/12 07:00",
-    "ore_rimaste": 15,
-    "lungo": false,
-    "stage": 13,
-    "stamina": 0,
-    "cc_diretti": 0,
-    "cc_negozio": 0,
-    "altri_premi": {
-     "Rush Medal": 65500,
-     "ZENKAI Rush Medal": 35
-    },
-    "drop": [],
-    "negozi": [
-     {
-      "id": "40001",
-      "nome": "Ultra Space-Time Rush",
-      "proprio": false,
-      "cc": 0,
-      "cc_costo": {},
-      "consigliati": [
-       "You're stronger than I thought. I'm surprised. ×1 (150 Rush Medal, max 1)",
-       "Expand Equipment Limit ×1 (15.000 Rush Medal, max 20)",
-       "RUSH LIMITED! #2 Summon Ticket ×1 (4.000 Rush Medal, max 15)",
-       "Expand Equipment Limit ×1 (1 ZENKAI Rush Medal, max 20)",
-       "I wanna see teamwork! ×1 (5.000 Rush Medal, max 48)",
-       "Blueprint ×1 (3.500 Rush Medal, max 6)",
-       "A God Facing a God ×1 (3.500 Rush Medal)",
-       "A Nostalgic Weapon ×1 (1.000 Rush Medal)"
-      ]
-     }
-    ],
-    "priorita": 3,
-    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
-    "link": "https://dblegends.net/event/40238"
+    "link": "https://dblegends.net/event/7024"
    },
    {
     "id": 105606,
@@ -690,7 +614,7 @@
     "tipo": "Doppio premio",
     "inizio": "sab 26/12 07:00",
     "fine": "sab 2/1 07:00",
-    "ore_rimaste": 87,
+    "ore_rimaste": 64,
     "lungo": false,
     "stage": 4,
     "stamina": 1,
@@ -711,7 +635,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 23/12 07:00",
     "fine": "sab 2/1 07:00",
-    "ore_rimaste": 87,
+    "ore_rimaste": 64,
     "lungo": false,
     "stage": 2,
     "stamina": 2,
@@ -735,7 +659,7 @@
     "tipo": "Rush",
     "inizio": "mer 23/12 07:00",
     "fine": "mer 6/1 07:00",
-    "ore_rimaste": 183,
+    "ore_rimaste": 160,
     "lungo": false,
     "stage": 1,
     "stamina": 0,
@@ -771,12 +695,52 @@
     "link": "https://dblegends.net/event/60154"
    },
    {
+    "id": 40239,
+    "nome": "ZENKAI Ultra Space-Time Rush",
+    "tipo": "Rush",
+    "inizio": "mer 30/12 07:00",
+    "fine": "mer 13/1 07:00",
+    "ore_rimaste": 328,
+    "lungo": false,
+    "stage": 13,
+    "stamina": 0,
+    "cc_diretti": 0,
+    "cc_negozio": 0,
+    "altri_premi": {
+     "Rush Medal": 65500,
+     "ZENKAI Rush Medal": 35
+    },
+    "drop": [],
+    "negozi": [
+     {
+      "id": "40001",
+      "nome": "Ultra Space-Time Rush",
+      "proprio": false,
+      "cc": 0,
+      "cc_costo": {},
+      "consigliati": [
+       "You're stronger than I thought. I'm surprised. ×1 (150 Rush Medal, max 1)",
+       "Expand Equipment Limit ×1 (15.000 Rush Medal, max 20)",
+       "RUSH LIMITED! #2 Summon Ticket ×1 (4.000 Rush Medal, max 15)",
+       "Expand Equipment Limit ×1 (1 ZENKAI Rush Medal, max 20)",
+       "I wanna see teamwork! ×1 (5.000 Rush Medal, max 48)",
+       "Blueprint ×1 (3.500 Rush Medal, max 6)",
+       "A God Facing a God ×1 (3.500 Rush Medal)",
+       "A Nostalgic Weapon ×1 (1.000 Rush Medal)"
+      ]
+     }
+    ],
+    "priorita": 3,
+    "motivo": "premi minori (materiali, Zeni, medaglie generiche)",
+    "link": "https://dblegends.net/event/40239"
+   },
+   {
     "id": 8002,
     "nome": "Ultimate Equipment Collection",
     "tipo": "Equip",
     "inizio": "mer 3/8 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 104,
     "stamina": 104,
@@ -797,7 +761,7 @@
     "tipo": "Storia/evento",
     "inizio": "dom 11/10 16:45",
     "fine": "mer 31/3 08:00",
-    "ore_rimaste": 2199,
+    "ore_rimaste": 2176,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -818,7 +782,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 21/7 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 27,
     "stamina": 27,
@@ -841,7 +805,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/4 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 15,
     "stamina": 45,
@@ -863,7 +827,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 15/3 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 12,
     "stamina": 36,
@@ -885,7 +849,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 16/9 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -908,7 +872,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 14/10 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 19,
     "stamina": 19,
@@ -931,7 +895,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 9/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -954,7 +918,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 18,
     "stamina": 18,
@@ -977,7 +941,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 12/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1005,7 +969,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 11/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 1,
     "stamina": 1,
@@ -1024,7 +988,7 @@
     "tipo": "Storia/evento",
     "inizio": "ven 13/11 04:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1051,7 +1015,7 @@
     "tipo": "Allenamento",
     "inizio": "mer 11/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 10,
     "stamina": 10,
@@ -1103,7 +1067,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/6 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 4,
     "stamina": 8,
@@ -1125,7 +1089,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 5,
     "stamina": 5,
@@ -1162,7 +1126,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 18/6 03:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1181,7 +1145,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 13/12 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 5,
     "stamina": 10,
@@ -1204,7 +1168,7 @@
     "tipo": "Storia/evento",
     "inizio": "mer 17/5 08:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 28,
     "stamina": 0,
@@ -1223,7 +1187,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 18/11 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 1,
     "stamina": 0,
@@ -1242,7 +1206,7 @@
     "tipo": "Storia/evento",
     "inizio": "gio 28/2 07:00",
     "fine": "lun 31/12 16:00",
-    "ore_rimaste": 26352,
+    "ore_rimaste": 26329,
     "lungo": true,
     "stage": 3,
     "stamina": 3,
@@ -1265,22 +1229,22 @@
   ],
   "prossimi": [
    {
-    "id": 7024,
-    "nome": "Dazzling! Bonus Battle Supreme Zeni",
-    "tipo": "Zeni",
-    "inizio": "mer 30/12 07:00",
-    "fine": "gio 31/12 07:00",
-    "link": "https://dblegends.net/event/7024"
+    "id": 13012,
+    "nome": "WEEKEND SPECIAL CHOICE!",
+    "tipo": "Weekend",
+    "inizio": "sab 2/1 07:00",
+    "fine": "mar 5/1 07:00",
+    "link": "https://dblegends.net/event/13012"
    },
    {
-    "id": 40239,
-    "nome": "ZENKAI Ultra Space-Time Rush",
-    "tipo": "Rush",
-    "inizio": "mer 30/12 07:00",
-    "fine": "mer 13/1 07:00",
-    "link": "https://dblegends.net/event/40239"
+    "id": 14002,
+    "nome": "WEEKEND Arts Boost Battle!",
+    "tipo": "Weekend",
+    "inizio": "sab 2/1 07:00",
+    "fine": "mar 5/1 07:00",
+    "link": "https://dblegends.net/event/14002"
    }
   ],
-  "nota_coach": "1) Scadono entro 24 ore (fino a mer 30/12 07:00): Transcend! Multi-Z Power Battle, Huzzah! Operation Get Characters! e ZENKAI Ultra Space-Time Rush.\n2) Entro 3 giorni: Ultimate Battle! Wicked Warrior Turles (fino a gio 31/12 07:00), Winter Holiday Gift Raid 2026 (fino a gio 31/12 07:00) e A Saiyan's Pride Super Saiyan Cabba (fino a gio 31/12 07:00).\n3) Chrono Crystal in palio negli eventi a tempo: 11.111.\n4) In arrivo: mer 30/12 07:00 Dazzling! Bonus Battle Supreme Zeni (un giorno solo) e mer 30/12 07:00 ZENKAI Ultra Space-Time Rush."
+  "nota_coach": "1) Scadono entro 24 ore (fino a gio 31/12 07:00): Ultimate Battle! Wicked Warrior Turles, A Saiyan's Pride Super Saiyan Cabba, Winter Holiday Gift Raid 2026 e Dazzling! Bonus Battle Supreme Zeni.\n2) Chrono Crystal in palio negli eventi a tempo: 11.111.\n3) In arrivo: sab 2/1 07:00 WEEKEND SPECIAL CHOICE! e sab 2/1 07:00 WEEKEND Arts Boost Battle!."
  }
 }
